@@ -27,13 +27,22 @@ html(lang="en")
       li: a(href="#other") Other
   h1#header Aldi Pramudya
   p.st AI, Data Science, SWE, GIS, anything but #[a(href="https://www.w3schools.com/whatis/whatis_frontenddev.asp") #[span.wr doing frontend]].
-  p.summary Semester 7 Computer Science student at #[a(href="https://ipb.ac.id" target="_blank" rel="noopener noreferrer") IPB University] (#[span.hl GPA 3.69/4.00], a number I'm legally required to mention). I build and deploy end-to-end ML systems, from data preprocessing and model benchmarking through to API development and cloud deployment. #[span.hl BNSP-Certified Data Analyst], graduate of the #[a(href="https://www.dbs.com/foundation" target="_blank" rel="noopener noreferrer") DBS Foundation] × #[a(href="https://www.dicoding.com" target="_blank" rel="noopener noreferrer") Dicoding] AI Engineering Cohort, and the person behind MoodSense, a mental health monitoring app that reads your mood better than most people do.
+  p.summary Fourth-year Computer Science student at #[a(href="https://ipb.ac.id" target="_blank" rel="noopener noreferrer") IPB University] (#[span.hl GPA 3.70/4.00], a number I'm legally required to mention). I spent three months as an intern leading development of a #[span.hl school operations ERP] built with Laravel and Next.js. I also build and deploy end-to-end ML systems, from data preprocessing and model benchmarking through to API development and cloud deployment. #[span.hl BNSP-Certified Data Analyst], graduate of the #[a(href="https://www.dbs.com/foundation" target="_blank" rel="noopener noreferrer") DBS Foundation] × #[a(href="https://www.dicoding.com" target="_blank" rel="noopener noreferrer") Dicoding] AI Engineering Cohort, and the person behind MoodSense, a mental health monitoring app that reads your mood better than most people do.
   p.summary I led backend development for #[a(href="https://ittoday.web.id/" target="_blank" rel="noopener noreferrer") IT-Today 2025] (#[span.hl 2,000+ users], none of whom ever saw my CSS) and design clean-architecture APIs with #[a(href="https://fastapi.tiangolo.com" target="_blank" rel="noopener noreferrer") FastAPI] and #[a(href="https://expressjs.com" target="_blank" rel="noopener noreferrer") Express.js]. Comfortable across the stack, from training neural networks in #[a(href="https://www.tensorflow.org" target="_blank" rel="noopener noreferrer") TensorFlow]/#[a(href="https://pytorch.org" target="_blank" rel="noopener noreferrer") PyTorch] to deploying containerized services on #[a(href="https://railway.app" target="_blank" rel="noopener noreferrer") Railway] and #[a(href="https://vercel.com" target="_blank" rel="noopener noreferrer") Vercel]. And no, the frontend joke above was not a lie. #[span.invisible-text I use LaTex for most of my college assignments. It is way better than MSWord or Google Docs. Also you're not supposed to be able to read this part.]
   blockquote
     span Good design is as little design as possible.
     author Some German guy
 
   h2#projects Projects?
+  h3.project-heading
+    | TropiCare – Tropical Disease Screening App
+    span.project-date October 2026
+  p.project-meta Team Hackathon Project, JOINTSXINSPIRE 2026
+  ul
+    li Co-developed a quiz-style screening app that routes users to emergency care, a specialized clinic, a community health center, or self-care.
+    li Refactored the triage backend (FastAPI, SQLModel, PostgreSQL) into a #[span.hl ports-and-adapters architecture] with a pure rule engine, protected by golden tests.
+    li Built nearest-facility recommendations with WhatsApp and Maps links, and integrated an OpenAI-compatible LLM gateway.
+
   h3.project-heading
     | Website for IT-Today 2025
     span.project-date January 2025 – November 2025
@@ -60,8 +69,8 @@ html(lang="en")
   ul
     li Architected a Clean Architecture backend with #[span.hl 9 vertical feature slices] (auth, submissions, verification, notifications, dashboard, etc.) using FastAPI and async SQLAlchemy.
     li Designed a verifier approval pipeline with sequential/parallel workflows and HMAC-SHA256 e-signature generation for official document signing.
-    li Implemented role-based access control with #[span.hl 4 user roles] (Mahasiswa, Dosen, Pejabat, Operator), JWT authentication, and rate limiting.
-    li Built a dynamic form template system with JSON Schema-based field definitions, supporting multiple letter types (SKA, SKPI, etc.) with auto-generated submission IDs.
+    li Implemented role-based access control with #[span.hl 4 user roles] (student, lecturer, official, operator), JWT authentication, and rate limiting.
+    li Built a dynamic form template system with JSON Schema-based field definitions, supporting multiple letter types (enrollment certificates, diploma supplements, etc.) with auto-generated submission IDs.
     li Integrated Cloudflare R2 for file storage, SMTP-based email notifications, and Docker containerization with auto-seeding demo data on first boot.
     li #[a(href="https://github.com/walidan-nadilaw/Schola/tree/main/backend" target="_blank" rel="noopener noreferrer") Click here to access github page].
 
@@ -96,21 +105,32 @@ html(lang="en")
     li #[a(href="https://ipb.link/final-ai-report-ann" target="_blank" rel="noopener noreferrer") Click here to access paper].
   h2#experience Experience
   h3.project-heading
+    | Tech Lead
+    span.project-date September 2026 – December 2026
+  p.project-meta Abbas Cikal Mulia Foundation (Robotiku Pontianak)
+  ul
+    li Led a #[span.hl team of 3] building #[span.hl Robotiku ERP], a Laravel 13 and Next.js 16 platform serving #[span.hl 242 students across 7 schools], covering billing, attendance, class sessions, and e-reports.
+    li Cut school invoicing #[span.hl from days to instant] with automated billing, and built bulk settlement, refunds, payment history, and PDF/Excel exports.
+    li Optimized database access by removing N+1 queries and adding indexes, and built tooling to migrate historical attendance and payment data.
+    li Set up GitHub Actions CI and Playwright end-to-end tests for #[span.hl 5 critical finance scenarios], alongside a backend suite of #[span.hl 1,100+ automated tests].
+    li Started #[span.hl Tadika SaaS], a multi-tenant school management system (TypeScript, Elysia, PostgreSQL, Next.js), and developed its online admissions portal with the team.
+    li Built a WhatsApp support assistant prototype with Hono, Redis, and an LLM, including handoff to human admins.
+  h3.project-heading
     | GIS Analyst and Cartographer
     span.project-date August 2026
-  p.project-meta KKN-T Desa Pamijahan
+  p.project-meta IPB University Community Service Program, Pamijahan Village
   ul
     li Converted #[span.hl 32 CAD layers] of the latest village boundary data (unreadable by QGIS) into GIS-ready formats.
-    li Produced #[span.hl 7 shapefiles] covering administrative boundaries (RT, RW, dusun), rivers, roads, public facility points, and neighboring village boundaries.
+    li Produced #[span.hl 7 shapefiles] covering administrative boundaries (neighborhoods, community units, hamlets), rivers, roads, public facility points, and neighboring village boundaries.
     li Repaired #[span.hl 20 invalid polygons] so no weird polygons made it into the final map.
     li Designed and stylized the final map with clean cartographic conventions.
     li Classified #[span.hl 3 land-use classes] (settlements, rice fields, and bare ground) from Google satellite imagery using #[span.hl Meta's Segment Anything Model (SAM)] via TerraLab's #[span.hl AI Segmentation], converting the resulting masks directly into the land-use shapefile.
-    li Calculated the total village area (#[span.hl 44,441,121 m² / 4,444.11 ha]) and per-RT area across #[span.hl 32 RT, 9 RW, and 4 dusun] for administrative planning.
-    li Received direct appreciation from the village secretary and other aparat desa for the deliverables.
+    li Calculated the total village area (#[span.hl 44,441,121 m² / 4,444.11 ha]) and per-neighborhood area across #[span.hl 32 neighborhoods, 9 community units, and 4 hamlets] for administrative planning.
+    li Received direct appreciation from the village secretary and other village officials for the deliverables.
   figure.peta-desa
     a(href="map-pamijahan-full.png", target="_blank" rel="noopener noreferrer")
-      img(src="../img/map-pamijahan-small.webp", alt="Administrative map of Desa Pamijahan", loading="lazy", width="2215", height="1477")
-    figcaption Administrative map of Desa Pamijahan (click for full resolution).
+      img(src="../img/map-pamijahan-small.webp", alt="Administrative map of Pamijahan Village", loading="lazy", width="2215", height="1477")
+    figcaption Administrative map of Pamijahan Village (click for full resolution).
   h3.project-heading
     | Head of Data-Informatics Division
     span.project-date February 2025 – December 2025
@@ -133,7 +153,7 @@ html(lang="en")
   h3.project-heading
     | Staff of Education Division
     span.project-date January 2025 – December 2025
-  p.project-meta Himpunan Mahasiswa Ilmu Komputer, IPB University
+  p.project-meta Computer Science Student Association, IPB University
   ul
     li Produced an educational video explaining pointers in C, animated using Python's Manim library.
     li Coordinated tutor recruitment for pre-midterm and pre-final exam sessions across #[span.hl 3 student batches].
@@ -157,13 +177,14 @@ html(lang="en")
     span.project-date August 2023 – Present
   p.project-meta IPB University
   ul
+    li Undergraduate thesis (in progress): habitat suitability modeling of whale sharks (#[em Rhincodon typus]) in Indonesia using domain adaptation and online data enrichment.
     li Relevant coursework, all #[span.hl A]: Artificial Intelligence, Quantitative Methods, Probability Theory, Digital Image Processing, Data Mining, Information Systems, System Analysis and Design, and Software Engineering.
     li Two #[span.hl AB] grades in Introduction to Computational Intelligence and Linear Algebra for Computing.
   h2#certs Certs
   h3.project-heading
     | Data Analyst Certification
     span.project-date July 2026 – July 2029
-  p.project-meta Badan Nasional Sertifikasi Profesi (BNSP)
+  p.project-meta Indonesian Professional Certification Authority (BNSP)
   ul
     li Credential ID: 631302120600038072026.
   h3.project-heading
@@ -175,7 +196,7 @@ html(lang="en")
     li #[a(href="https://www.linkedin.com/in/pramaldi/details/certifications/" target="_blank" rel="noopener noreferrer") Click here to see all credentials on LinkedIn].
   h2#other Other
   ul
-    li Certified "Orang Paling Asik dan Jago", issued by the village of Pamijahan in 2026 #[small (the sekretaris desa said "oke mas, makasih ya", which counts as official certification).]
+    li Certified "Orang Paling Asik dan Jago" (Coolest and Most Skilled Person), issued by the village of Pamijahan in 2026 #[small (the sekretaris desa said "oke mas, makasih ya", which counts as official certification).]
 
   footer.template-credit
     p This portfolio is built on the #[a(href="https://github.com/denysvitali/thebestmotherfuckingwebsite" target="_blank" rel="noopener noreferrer") thebestmotherfuckingwebsite] template by #[a(href="https://denv.it/" target="_blank" rel="noopener noreferrer") Denys Vitali].
