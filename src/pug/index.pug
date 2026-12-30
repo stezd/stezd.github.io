@@ -35,6 +35,15 @@ html(lang="en")
 
   h2#projects Projects?
   h3.project-heading
+    | Encrypted Document Library
+    span.project-date October 2026
+  p.project-meta Personal Project
+  ul
+    li Built a private document storage and reading app (Next.js, Elysia, Supabase, Cloudflare R2) with #[span.hl client-side encryption], so cloud storage only ever holds ciphertext.
+    li Implemented chunked streaming encryption (XChaCha20-Poly1305, via libsodium) and resumable multipart uploads for files #[span.hl up to 1 GB].
+    li Secured access with row-level security, presigned URLs, and role-based permissions, backed by #[span.hl 561 automated tests].
+
+  h3.project-heading
     | TropiCare – Tropical Disease Screening App
     span.project-date October 2026
   p.project-meta Team Hackathon Project, JOINTSXINSPIRE 2026
